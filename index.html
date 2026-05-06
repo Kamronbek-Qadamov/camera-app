@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Kamera Bilan Ishlash</title>
+    <style>
+        #video { border: 2px solid #333; width: 100%; max-width: 500px; }
+        #canvas { display: none; } /* Rasmni saqlash uchun yashirin joy */
+        .container { text-align: center; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Kameradan foydalanish</h2>
+    <video id="video" autoplay playsinline></video>
+    <br>
+    <button id="snap">Rasmga olish</button>
+    <canvas id="canvas" width="640" height="480"></canvas>
+    
+    <h3>Natija:</h3>
+    <img id="photo" alt="Olingan rasm bu yerda chiqadi">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
